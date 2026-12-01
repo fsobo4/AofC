@@ -1987,8 +1987,18 @@ fcount <- function(input) {
 
 counted <- fcount(g)
 
-cs <- sort(counted, decreasing = TRUE)
+cd <- sort(counted, decreasing = TRUE)
 
-f <- as.numeric(names(cs[1:3]))
+d <- as.numeric(names(cd[1:3]))
 
-ans <- prod(f[1:3])
+#answer to part 2
+ans1 <- prod(d[1:3])
+
+ci <- sort(counted, decreasing = FALSE)
+
+i <- as.numeric(names(ci[1:3]))
+
+#answer to part 1
+ans2 <- (prod(i[1:3]))
+
+
