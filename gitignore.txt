@@ -1,1 +1,1 @@
-.AofC.3.txt
+*.AofC.3.txt
